@@ -87,7 +87,7 @@ def main():
         plt.plot(x,y,'k-')
         plt.plot([resx],[0.5],'ro',label='Resolution = '+str(resn)+r'$\mathrm{\AA}$')
         plt.legend()
-        plt.xlabel('Resolution (1/$\mathrm{\AA}$)')
+        plt.xlabel(r'Resolution (1/$\mathrm{\AA}$)')
         plt.ylabel('Fourier Shell Correlation')
         plt.savefig(output+'.png',dpi=150)
         plt.close()

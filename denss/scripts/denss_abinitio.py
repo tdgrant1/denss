@@ -155,7 +155,7 @@ def main():
         par2 = host.twinx()
 
         host.set_xlabel('Step')
-        host.set_ylabel('$\chi^2$')
+        host.set_ylabel(r'$\chi^2$')
         par1.set_ylabel('Rg')
         par2.set_ylabel('Support Volume')
 
@@ -166,7 +166,7 @@ def main():
         from matplotlib.collections import LineCollection
         from matplotlib.lines import Line2D
 
-        p1, = host.plot(chis, color=color1, label="$\chi^2$")
+        p1, = host.plot(chis, color=color1, label=r"$\chi^2$")
 
         # Create the line segments for rg with varying colors
         steps = np.arange(len(rg))
