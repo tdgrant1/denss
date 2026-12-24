@@ -164,7 +164,7 @@ def main():
         par2 = host.twinx()
 
         host.set_xlabel('Step')
-        host.set_ylabel('$\chi^2$')
+        host.set_ylabel(r'$\chi^2$')
         par1.set_ylabel('Rg')
         par2.set_ylabel('Support Volume')
 
@@ -172,7 +172,7 @@ def main():
         color2 = plt.cm.viridis(0.5)
         color3 = plt.cm.viridis(.9)
 
-        p1, = host.plot(chis[chis>0], color=color1,label="$\chi^2$")
+        p1, = host.plot(chis[chis>0], color=color1,label=r"$\chi^2$")
         p2, = par1.plot(rg[rg!=0], color=color2, label="Rg")
         p3, = par2.plot(supportV[supportV>0], color=color3, label="Support Volume")
 
